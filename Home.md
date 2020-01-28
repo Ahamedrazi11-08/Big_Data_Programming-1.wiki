@@ -10,7 +10,7 @@ Cloudera is a company founded in 2008. This company is similar to mapreduce or h
 [virtualbox](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/Documentation/virtualbox.PNG)
 
 # Hue Visualization 
-[Appended files](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/Documentation/appended.PNG)
+[](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/Documentation/appended.PNG)
 [FirstFive lines](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/Documentation/firstfive.PNG)
 [first](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/tree/master/Documentation/first.PNG)
 [lastfivelines](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/Documentation/lastfive.PNG)
