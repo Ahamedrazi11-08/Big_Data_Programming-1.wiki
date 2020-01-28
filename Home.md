@@ -7,16 +7,16 @@ Cloudera is a company founded in 2008. This company is similar to mapreduce or h
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/Documentation/cloudera%20setup.PNG)
 
 #cloudera environment in virtualbox
-[virtualbox](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/Documentation/virtualbox.PNG)
+![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/Documentation/virtualbox.PNG)
 
 # Hue Visualization 
-[](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/Documentation/appended.PNG)
-[FirstFive lines](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/Documentation/firstfive.PNG)
-[first](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/tree/master/Documentation/first.PNG)
-[lastfivelines](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/Documentation/lastfive.PNG)
-[last](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/Documentation/last.PNG)
+![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/Documentation/appended.PNG)
+![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/Documentation/firstfive.PNG)
+![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/tree/master/Documentation/first.PNG)
+![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/Documentation/lastfive.PNG)
+![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/Documentation/last.PNG)
 
-[Final all merged](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/Documentation/all%20merged.PNG)
+![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/Documentation/all%20merged.PNG)
 
 
 
