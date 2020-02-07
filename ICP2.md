@@ -8,6 +8,7 @@ You can use your own IDE. Here I used Eclipse Luna which is already there in Clo
 2)Creating a project in eclipse and class(wordcount.java and and startswithA.java)
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP-2/Documnetation/wordcountprogram.PNG) 
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP-2/Documnetation/startswith%20A.PNG)
+![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP-2/Documnetation/primenumberprogram.PNG)
 
 3) Added  libraries 
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP-2/Documnetation/libraries.PNG)
@@ -29,6 +30,7 @@ You can use your own IDE. Here I used Eclipse Luna which is already there in Clo
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP-2/Documnetation/Huefile.PNG)
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP-2/Documnetation/huewordcount.PNG)
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP-2/Documnetation/HuestartswithA.PNG)
+![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP-2/Documnetation/hueprimeoutput.PNG)
 
 
 
