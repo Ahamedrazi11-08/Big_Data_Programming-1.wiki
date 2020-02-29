@@ -1,0 +1,1 @@
+# SQOOP: ## Sqoop a tool to import and export from and to hdfs to and from mysql respectively.
