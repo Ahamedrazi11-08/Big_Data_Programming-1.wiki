@@ -18,7 +18,7 @@
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP6/Documentation/films-loaded.PNG)
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP6/Documentation/books-loaded.PNG)
 # 10 Queries:
-## films term single query;
+## films single term query;
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP6/Documentation/film-1-single%20query.PNG)
 ## films multi term query:
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP6/Documentation/film-2-multi-term-query.PNG)
