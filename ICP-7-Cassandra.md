@@ -43,7 +43,7 @@ select last_name,salary,manager_id from employeesnormal where salary = 45000 ALL
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/NORMALQUERY-5.PNG)
 
 # BONUS:
-## CREATING EMPLOYEES TABLE ABD DISPLAY EMPTY TABLE :
+## CREATING EMPLOYEES TABLE And DISPLAY EMPTY TABLE :
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/table%20created.PNG)
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/empty%20table%20display.PNG)
 ## copying employees.csv data into employee table using copy command.
