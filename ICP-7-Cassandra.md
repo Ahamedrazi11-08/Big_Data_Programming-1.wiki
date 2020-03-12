@@ -42,6 +42,40 @@ select last_name, salary from employeesnormal ALLOW FILTERING;
 select last_name,salary,manager_id from employeesnormal where salary = 45000 ALLOW FILTERING;
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/NORMALQUERY-5.PNG)
 
+# BONUS:
+## CREATING EMPLOYEES TABLE ABD DISPLAY EMPTY TABLE :
+![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/table%20created.PNG)
+![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/empty%20table%20display.PNG)
+## copying employees.csv data into employee table using copy command.
+COPY employees(employee_id,department,last_name,years_with_company,hire_date,
+job_title,salary,manager_id) from 'C:\Users\ahame\Desktop\icp7\employee_entries.csv' with HEADER=TRUE AND DELIMITER='|';
+![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/copycsv%20into%20table%20(importing).PNG)
+![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/employeetable%20data%20after%20importing%20from%20csv.PNG)
+## EXECUTING CQL FOR ALL QUERIES "ALLQUERIES.TXT" CONATINS ALLL THE FIVE QUERIES using command:
+SOURCE 'C:\Users\ahame\Desktop\icp7\ALLQUERIES.TXT';
+![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/EXECUTING%20ALL%20QUERIES%20USING%20CQL.PNG)
+## 1-select employee_id,last_name,job_title,hire_date from employeesnormal ALLOW FILTERING;
+![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/QUERY-1.PNG)
+## 2-select last_name,salary from employeesnormalwhere job_title = 'CLERK' ALLOW FILTERING;
+![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/QUERY-2.PNG)
+## 3-select last_name,job_title,salary from employeesnormalwhere hire_date = '2000-02-18' ALLOW FILTERING;
+![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/QUERY-3.PNG)
+## 4-select last_name, salary from employeesnormal ALLOW FILTERING;
+![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/QUERY-4.PNG)
+## 5-select last_name,salary,manager_id from employeesnormal where salary = 45000 ALLOW FILTERING;
+![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/QUERY-5.PNG)
+
+## last name Strating with j,s,g and count.
+SELECT last_name,count(*) from emoloyees where last_name like 'j%' allow filtering;
+SELECT last_name,count(*) from emoloyees where last_name like 'G%' allow filtering;
+SELECT last_name,count(*) from emoloyees where last_name like 's%' allow filtering;
+![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/starts%20with%20g.PNG)
+![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/starts%20with%20jj.PNG)	
+![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/starts%20with%20s.PNG)  
+
+ 	
+
+
 	
 	
 	
