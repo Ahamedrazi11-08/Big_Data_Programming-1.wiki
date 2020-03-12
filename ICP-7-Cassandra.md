@@ -24,9 +24,11 @@ job_title text,salary int,manager_id int,PRIMARY KEY(employee_id));
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/normal%20table%20created.PNG)
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/desc%20and%20display%20empty%20employeesnormal%20table.PNG)
 ## populating table with employees data
-![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/values%20inserted%20into%20normalemployees%20table.PNG)
-## dispalying employeesnormal table data afer data entered;
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/normaltable%20data%20entered.PNG)
+
+## 1.List the empID,ename,jobtitle,and hiredate of employee from the employee table.
+select employee_id,last_name,job_title,hire_date from employeesnormal ALLOW FILTERING;
+![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/normalquery-1.PNG)
 
 	
 	
