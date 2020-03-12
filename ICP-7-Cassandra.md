@@ -15,4 +15,27 @@
 ## Namespace creation and using :
 CREATE KEYSPACE AHAMEDRAZI WITH REPLICATION={'class':'SimpleStrategy','replication_factor':1};
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/keyspacecreated%20and%20used.PNG)
+## creating table and displaying empty table:
+// creating table 
+drop table if exists employeesnormal;
+
+CREATE TABLE employeesnormal (employee_id int,department text,last_name text,years_with_company int,hire_date date,
+job_title text,salary int,manager_id int,PRIMARY KEY(employee_id));
+![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/normal%20table%20created.PNG)
+![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/desc%20and%20display%20empty%20employeesnormal%20table.PNG)
+## populating table with employees data
+![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/values%20inserted%20into%20normalemployees%20table.PNG)
+## dispalying employeesnormal table data afer data entered;
+![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/normaltable%20data%20entered.PNG)
+
+	
+	
+	
+	
+	
+	
+	
+	
+	
+
 
