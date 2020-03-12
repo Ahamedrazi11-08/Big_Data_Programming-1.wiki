@@ -51,7 +51,7 @@ COPY employees(employee_id,department,last_name,years_with_company,hire_date,
 job_title,salary,manager_id) from 'C:\Users\ahame\Desktop\icp7\employee_entries.csv' with HEADER=TRUE AND DELIMITER='|';
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/copycsv%20into%20table%20(importing).PNG)
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/employeetable%20data%20after%20importing%20from%20csv.PNG)
-## EXECUTING CQL FOR ALL QUERIES "ALLQUERIES.TXT" CONATINS ALLL THE FIVE QUERIES using command:
+## EXECUTING CQL FOR ALL QUERIES "ALLQUERIES.TXT" Containing  ALL THE FIVE QUERIES using command:
 SOURCE 'C:\Users\ahame\Desktop\icp7\ALLQUERIES.TXT';
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/EXECUTING%20ALL%20QUERIES%20USING%20CQL.PNG)
 ## 1-select employee_id,last_name,job_title,hire_date from employeesnormal ALLOW FILTERING;
