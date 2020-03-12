@@ -54,18 +54,23 @@ job_title,salary,manager_id) from 'C:\Users\ahame\Desktop\icp7\employee_entries.
 ## EXECUTING CQL FOR ALL QUERIES "ALLQUERIES.TXT" Containing  ALL THE FIVE QUERIES using command:
 SOURCE 'C:\Users\ahame\Desktop\icp7\ALLQUERIES.TXT';
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/EXECUTING%20ALL%20QUERIES%20USING%20CQL.PNG)
-## 1-select employee_id,last_name,job_title,hire_date from employeesnormal ALLOW FILTERING;
+## 1-List the empID,ename,jobtitle,and hiredate of employee from the employee table.
+select employee_id,last_name,job_title,hire_date from employeesnormal ALLOW FILTERING;
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/QUERY-1.PNG)
-## 2-select last_name,salary from employeesnormalwhere job_title = 'CLERK' ALLOW FILTERING;
+## 2.List the name,salary of the employees who are clerks.
+select last_name,salary from employeesnormalwhere job_title = 'CLERK' ALLOW FILTERING;
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/QUERY-2.PNG)
-## 3-select last_name,job_title,salary from employeesnormalwhere hire_date = '2000-02-18' ALLOW FILTERING;
+## 3-List the name,job,salary of every employee joined on ‘february18,2000’,
+select last_name,job_title,salary from employeesnormalwhere hire_date = '2000-02-18' ALLOW FILTERING;
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/QUERY-3.PNG)
-## 4-select last_name, salary from employeesnormal ALLOW FILTERING;
+## 4-List name and annual salary of all the employees.
+select last_name, salary from employeesnormal ALLOW FILTERING;
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/QUERY-4.PNG)
-## 5-select last_name,salary,manager_id from employeesnormal where salary = 45000 ALLOW FILTERING;
+## 5-Display employees’ names, salary and manager values of those employees whose salary is 45000 from EMP table using SELECT statement.
+select last_name,salary,manager_id from employeesnormal where salary = 45000 ALLOW FILTERING;
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/QUERY-5.PNG)
 
-## last name Strating with j,s,g and count.
+## last name Starting with j,s,g and count.
 SELECT last_name,count(*) from emoloyees where last_name like 'j%' allow filtering;
 SELECT last_name,count(*) from emoloyees where last_name like 'G%' allow filtering;
 SELECT last_name,count(*) from emoloyees where last_name like 's%' allow filtering;
