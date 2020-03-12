@@ -29,6 +29,18 @@ job_title text,salary int,manager_id int,PRIMARY KEY(employee_id));
 ## 1.List the empID,ename,jobtitle,and hiredate of employee from the employee table.
 select employee_id,last_name,job_title,hire_date from employeesnormal ALLOW FILTERING;
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/normalquery-1.PNG)
+## 2.List the name,salary of the employees who are clerks.
+select last_name,salary from employeesnormalwhere job_title = 'CLERK' ALLOW FILTERING;
+![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/normalquery-2.PNG)
+## 3.List the name,job,salary of every employee joined on ‘february18,2000’,
+select last_name,job_title,salary from employeesnormalwhere hire_date = '2000-02-18' ALLOW FILTERING;
+![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/NORMALQUERY-3.PNG)
+## 4.List name and annual salary of all the employees.
+select last_name, salary from employeesnormal ALLOW FILTERING;
+![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/NORAMLQUERY-4.PNG)
+## 5.Display employees’ names, salary and manager values of those employees whose salary is 45000 from EMP table using SELECT statement.
+select last_name,salary,manager_id from employeesnormal where salary = 45000 ALLOW FILTERING;
+![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/ICP7/DOCUMENTATION/NORMALQUERY-5.PNG)
 
 	
 	
