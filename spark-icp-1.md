@@ -24,10 +24,11 @@ key as word and counts as value being  produced and saved into countoutput file:
 
 # Task-2 Secondary Sorting;
 Secondary sort is a technique that allows the MapReduce programmer to control the order that the values show up within a reduce function call.
+ Input, contains the comma-separated values, where we are splitting the data bylines and applying flatMap and performing transformations and actions on the data input using MapReduce.
 ### Input:
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/spark-icp1/documentation/secondaryinput.PNG)
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/spark-icp1/documentation/secondaryinput2.PNG)
-### trandformations:
+### transformation:
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/spark-icp1/documentation/secondarytransformations.PNG)
 ### Actions:
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/spark-icp1/documentation/secondaryactions.PNG)
