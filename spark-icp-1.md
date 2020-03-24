@@ -36,4 +36,4 @@ Secondary sort is a technique that allows the MapReduce programmer to control th
 ### Final Output;
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/spark-icp1/documentation/secondaryoutput1.PNG)
 ![](https://github.com/Ahamedrazi11-08/Big_Data_Programming-1/blob/master/spark-icp1/documentation/secondaryoutput2.PNG)
-                                               # Thank You 
+                                              
