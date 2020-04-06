@@ -37,5 +37,8 @@ The DFS algorithm is a recursive algorithm that uses the idea of backtracking. I
 1. The memory requirement is Linear WRT Nodes.
 2. Less time and space complexity.
 3. The solution can be found out without much more search.
+## References:
+https://codereview.stackexchange.com/questions/29699/bfs-and-dfs-in-scala
+https://stackoverflow.com/questions/5471234/how-to-implement-a-dfs-with-immutable-data-types
 
 
